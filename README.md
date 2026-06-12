@@ -50,7 +50,7 @@ Aplikasi web untuk memudahkan petugas perpustakaan program studi mengelola sirku
 ### 1. Clone Repositori
 
 ```bash
-git clone https://github.com/username/simpus.git
+git clone https://github.com/fnur5/simpus.git
 cd simpus
 ```
 
